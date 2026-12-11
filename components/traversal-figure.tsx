@@ -30,11 +30,12 @@ export function TraversalFigure() {
       caption={TRAVERSAL_FIGURE.caption}
     >
       <Diagram
+        className="min-w-0"
         label={TRAVERSAL_FIGURE.caption}
         nodes={[
           { id: 'person', name: 'One person', x: 0, y: 50 },
           ...STEPS.map((name, index) => ({ id: name, name, x: 50, y: 12 + index * 38 })),
-          { id: 'product', name: 'Sensitive product', subtitle: 'checked against policy', x: 100, y: 50, emphasis: true },
+          { id: 'product', name: 'Sensitive product', subtitle: 'checked against policy', x: 86, y: 50, emphasis: true },
         ]}
         relations={[
           ...STEPS.map((name) => ({ from: 'person', to: name, label: 'viewed' })),

@@ -30,7 +30,7 @@ const TWIN = {
   id: 'twin',
   name: 'One graph',
   subtitle: 'membership · grant · activity',
-  x: 100,
+  x: 86,
   y: 50,
   emphasis: true,
 } as const;
@@ -43,6 +43,7 @@ export function EstateGraphFigure() {
       caption={ESTATE_FIGURE.caption}
     >
       <Diagram
+        className="min-w-0"
         label={ESTATE_FIGURE.caption}
         nodes={[
           ...SOURCES.map((name, index) => ({

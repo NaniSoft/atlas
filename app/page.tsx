@@ -198,7 +198,7 @@ export default function Landing(): ReactElement {
           drift from the assembly the other four sites make. It is `aria-hidden`
           because a medium is not information. The `main` the chrome renders
           carries the slot the ground's stacking contract names. */}
-      <Ground01 />
+      <Ground01 intensity="subtle" />
       {/* The thesis, the page's own h1, and the pipeline running beside it.
 
           The band is the design system's rather than this page's: the column split,

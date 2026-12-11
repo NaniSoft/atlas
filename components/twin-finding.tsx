@@ -19,9 +19,9 @@
 import { Diagram } from '@nanisoft/prism-ui/components/diagram';
 
 const NODES = [
-  { id: 'person', name: 'j.harper', subtitle: 'a person', x: 0, y: 50 },
-  { id: 'product', name: 'P-1042', subtitle: 'Payroll-NG, sensitive', x: 100, y: 50, emphasis: true },
-  { id: 'group', name: 'G-SR', subtitle: 'the backing group', x: 50, y: 92 },
+  { id: 'person', name: 'j.harper', subtitle: 'a person', x: 14, y: 50 },
+  { id: 'product', name: 'P-1042', subtitle: 'Payroll-NG, sensitive', x: 84, y: 50, emphasis: true },
+  { id: 'group', name: 'G-SR', subtitle: 'the backing group', x: 49, y: 92 },
 ] as const;
 
 const RELATIONS = [
@@ -32,6 +32,7 @@ const RELATIONS = [
 export function TwinFinding() {
   return (
     <Diagram
+      className="min-w-0"
       label="The finding: j.harper viewed P-1042, a sensitive product, with no membership edge to G-SR backing the view."
       nodes={NODES.map((n) => ({ ...n }))}
       relations={RELATIONS.map((r) => ({ ...r }))}

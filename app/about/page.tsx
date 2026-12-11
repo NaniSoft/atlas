@@ -80,7 +80,7 @@ export default function AboutPage(): ReactElement {
         />
       </Section>
 
-      <Section>
+      <Section size="compact">
         <SectionHeading as="h2" align="left" title="From estates to a twin" />
         <Prose>
           {STORY.map((paragraph) => (
@@ -91,7 +91,7 @@ export default function AboutPage(): ReactElement {
 
       <NoteGrid01 headingLevel="h2" title="What Atlas does" notes={CAPABILITIES} />
 
-      <Section>
+      <Section size="compact">
         <SectionHeading as="h2" align="left" title="Where the honesty lives" />
         <Prose>
           <p>
@@ -110,7 +110,7 @@ export default function AboutPage(): ReactElement {
         </Prose>
       </Section>
 
-      <Section>
+      <Section size="compact">
         <SectionHeading as="h2" align="left" title="Keep going" />
         <DSGrid columns={3} gap="md">
           {KEEP_GOING.map((link, index) => (

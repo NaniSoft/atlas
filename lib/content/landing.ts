@@ -126,7 +126,7 @@ export const USE_CASES_MORE = {
 export const STACK_PRODUCTS: ReadonlyArray<{ name: string; role: string; realName: string }> = [
   { name: 'Trailhead', role: 'Orchestration', realName: 'Airflow' },
   { name: 'Forge', role: 'Transform', realName: 'Spark + dbt' },
-  { name: 'Bedrock', role: 'Lakehouse', realName: 'Nessie (Iceberg catalog, Postgres, S3)' },
+  { name: 'Bedrock', role: 'Lakehouse', realName: 'Nessie + Postgres + S3' },
   { name: 'Overlook', role: 'Query', realName: 'Trino' },
   { name: 'Blueprint', role: 'Schema', realName: 'DataGerry' },
   { name: 'Watchtower', role: 'Observability', realName: 'Prometheus + Grafana + Loki' },
